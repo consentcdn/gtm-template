@@ -1,0 +1,5 @@
+homepage: "https://cookiesmarcablanca.es/"
+documentation: "https://cookiesmarcablanca.es/ayuda/plantilla-google-tag-manager/"
+versions:
+  - sha: 4839de08116041c29755dc39b1f5f86a5163f43a
+    changeNotes: Primera versión.
