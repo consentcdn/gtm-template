@@ -12,7 +12,7 @@ Options: site code, deny by default only in the EEA, `ads_data_redaction`, `url_
 
 Data layer events: `cookie_consent_update` when the visitor chooses or changes the choice, `ccdn_consent_ready` on every page load once a choice exists.
 
-Documentation (Spanish): https://cookiesmarcablanca.es/ayuda/plantilla-google-tag-manager/
+Documentation (Spanish): https://consentcdn.es/google-tag-manager/
 
 ## Licence
 
