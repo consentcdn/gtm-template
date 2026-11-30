@@ -567,7 +567,7 @@ scenarios:
     mock('injectScript', (url, ok) => ok());
     runCode(mockData);
     assertApi('updateConsentState').wasCalled();
-    assertApi('gtmOnSuccess').wasCalled()
+    assertApi('gtmOnSuccess').wasCalled();
 
 
 ___NOTES___
